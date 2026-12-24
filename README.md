@@ -51,6 +51,6 @@ The goal isn't to blindly trust AI-generated design work. It's to understand how
 
 ## 🙌 Credits & Acknowledgements
 - **[Kishore Damam — VLSI Agent Kit](https://github.com/KishoreDamam/VLSI-agkit)** for VLSI-focused agent skills and domain guidance.
-- **[free-fcc-claude](https://github.com/free-fcc-claude)** for related Claude/AI coding-agent learning resources and inspiration.
+- **[free-fcc-claude](https://github.com/alishahryar1/free-claude-code)** for related Claude/AI coding-agent learning resources and inspiration.
 
 Created and maintained by **[Dutt Panchal](https://github.com/DuttPanchal04)**.
