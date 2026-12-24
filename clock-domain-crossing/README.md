@@ -1,29 +1,24 @@
-# 🔀 Clock Domain Crossing (CDC)
+# 🔀 Clock Domain Crossing
 
-Explore a CDC requirement and review a synchronizer implementation, design notes, testbench, and simulation artifacts. CDC safety requires careful architecture and tool-based verification.
+Explore CDC requirements, synchronizer RTL, design notes, review, testbench, and simulation artifacts.
 
 ## 📁 Lab Contents
-
-- **Input:** `cdc_spec.md` — the starter design, specification, or debug material.
-- **Output:** `cdc_synchronizer.sv, cdc_design_notes.md, cdc_review.md, testbench and waveform/log artifacts` — generated or analyzed artifacts to study.
+- **Input:** `cdc_spec.md` — starter design, specification, or report.
+- **Output:** `cdc_synchronizer.sv, CDC notes/review and testbench/waveform/log files` — artifacts to study.
 
 ## 🧑‍💻 Beginner Walkthrough
-
-1. Open the [input folder](./input/) and read the starter file(s) carefully.
+1. Read the input files and understand the task before prompting an agent.
 2. Set up an AI coding agent and install the matching skill from [VLSI Agent Kit](https://github.com/KishoreDamam/VLSI-agkit).
-3. Point the agent to the input files and ask it to explain the task and plan its work before making changes.
-4. Let it produce the requested RTL, analysis, constraints, testbench, or flow script in a separate output area.
-5. Read the [output folder](./output/) and compare its artifacts with the original requirements.
-6. Independently validate the result using the appropriate simulation, formal, lint, synthesis, STA, CDC, DFT, or vendor tool. Adapt commands and paths to your environment.
+3. Ask the agent to explain requirements and plan its approach first.
+4. Point it to the lab inputs and have it produce or analyze files separately from originals.
+5. Review outputs and compare them with the specification.
+6. Independently validate using relevant EDA tools; adapt commands and paths to your setup.
 
 ## 🔍 What to Focus On
-
-Read cdc_spec.md first. Use an agent with the CDC skill to propose the architecture and RTL, then review its explanation and testbench. Run simulation and CDC analysis with appropriate tools; ordinary simulation alone cannot prove metastability safety.
+Read cdc_spec.md, then ask a CDC-skilled agent to propose architecture and RTL. Review assumptions and testbench; use CDC analysis tools too, since simulation alone cannot prove metastability safety.
 
 ## ⚠️ Learning Lab Disclaimer
-
-This is a hands-on learning example. AI-generated design/code and reports require engineering review and tool-based validation. Results can vary with agent, skill version, toolchain, constraints, and target technology.
+These are practice examples, not production-ready IP or signoff collateral. AI output requires engineering review and tool-based validation; results vary with skill/tool versions and project setup.
 
 ## 🙌 Credits
-
-Skill guidance and source kit: [Kishore Damam — VLSI Agent Kit](https://github.com/KishoreDamam/VLSI-agkit). Related AI coding-agent resources: [free-fcc-claude](https://github.com/free-fcc-claude).
+Skill source: [Kishore Damam — VLSI Agent Kit](https://github.com/KishoreDamam/VLSI-agkit). Related learning resources: [free-fcc-claude](https://github.com/free-fcc-claude).
