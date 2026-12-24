@@ -1,0 +1,43 @@
+
+Design: simple_datapath
+Clock: core_clk
+Clock Period: 5.000 ns
+
+Path 1: Setup Violation
+
+Startpoint: u_reg_a/Q
+Endpoint:   u_reg_b/D
+
+Data Arrival Time:       5.420 ns
+Data Required Time:      5.000 ns
+Setup Slack:            -0.420 ns
+
+Path Details:
+  Clock-to-Q Delay:      0.350 ns
+  Combinational Delay:   4.700 ns
+  Setup Time:            0.250 ns
+  Clock Uncertainty:     0.200 ns
+
+Path 2: Hold Violation
+
+Startpoint: u_reg_c/Q
+Endpoint:   u_reg_d/D
+
+Data Arrival Time:       0.080 ns
+Data Required Time:      0.180 ns
+Hold Slack:             -0.100 ns
+
+Path Details:
+  Clock-to-Q Delay:      0.050 ns
+  Combinational Delay:   0.030 ns
+  Hold Requirement:     0.080 ns
+  Clock Skew Contribution: 0.020 ns
+
+Path 3: Passing Setup Path
+
+Startpoint: u_reg_e/Q
+Endpoint:   u_reg_f/D
+
+Data Arrival Time:       3.100 ns
+Data Required Time:      5.000 ns
+Setup Slack:             1.900 ns
