@@ -10,8 +10,8 @@ Practice interpreting timing reports, slack, critical paths, and timing bottlene
 1. Read the input files and understand the task before prompting an agent.
 2. Set up an AI coding agent and install the matching skill from [VLSI Agent Kit](https://github.com/KishoreDamam/VLSI-agkit).
 3. Ask the agent to explain requirements and plan its approach first.
-4. Point it to the lab inputs and have it produce or analyze files separately from the originals.
-5. Review the outputs and compare them with the specification.
+4. Point it to the lab inputs and have it produce or analyze files separately from originals.
+5. Review outputs and compare them with the specification.
 6. Independently validate using relevant EDA tools; adapt commands and paths to your setup.
 
 ## 🔍 What to Focus On
