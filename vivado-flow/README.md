@@ -21,4 +21,4 @@ Ensure Vivado and target settings are ready. Review RTL and Tcl, adapt paths, an
 These are practice examples, not production-ready IP or signoff collateral. AI output requires engineering review and tool-based validation; results vary with skill/tool versions and project setup.
 
 ## 🙌 Credits
-Skill source: [Kishore Damam — VLSI Agent Kit](https://github.com/KishoreDamam/VLSI-agkit). Related learning resources: [free-fcc-claude](https://github.com/free-fcc-claude).
+Skill source: [Kishore Damam — VLSI Agent Kit](https://github.com/KishoreDamam/VLSI-agkit). Related learning resources: [free-fcc-claude](https://github.com/alishahryar1/free-claude-code).
