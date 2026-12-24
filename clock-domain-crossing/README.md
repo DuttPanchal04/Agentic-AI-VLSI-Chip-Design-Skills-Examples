@@ -21,4 +21,4 @@ Read cdc_spec.md, then ask a CDC-skilled agent to propose architecture and RTL. 
 These are practice examples, not production-ready IP or signoff collateral. AI output requires engineering review and tool-based validation; results vary with skill/tool versions and project setup.
 
 ## 🙌 Credits
-Skill source: [Kishore Damam — VLSI Agent Kit](https://github.com/KishoreDamam/VLSI-agkit). Related learning resources: [free-fcc-claude](https://github.com/free-fcc-claude).
+Skill source: [Kishore Damam — VLSI Agent Kit](https://github.com/KishoreDamam/VLSI-agkit). Related learning resources: [free-fcc-claude](https://github.com/alishahryar1/free-claude-code).
