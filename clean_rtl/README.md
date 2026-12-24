@@ -1,21 +1,24 @@
-PROJECT: Programmable Timer / Counter
+# 🧹 Clean RTL
 
-FUNCTIONAL REQUIREMENTS:
+Review existing RTL for coding-quality and synthesis concerns, then explore a cleaned implementation and documented changes.
 
-1. The design has an 8-bit counter.
-2. RESET is synchronous and active-high.
-3. When RESET is asserted, counter and DONE must clear.
-4. When EN is high, the counter increments on each rising clock edge.
-5. When the counter reaches LIMIT and EN is high,
-   the counter returns to zero.
-6. DONE must pulse high for one clock cycle when the
-   terminal count is reached.
-7. When SEL is high, Q displays the counter value.
-8. When SEL is low, Q displays DATA.
-9. Q must always have a valid combinational value.
-10. Unused or redundant logic must be removed.
+## 📁 Lab Contents
+- **Input:** `timer_original.v` — starter design, specification, or report.
+- **Output:** `timer_clean.sv, original_rtl_review.md, changes.md` — artifacts to study.
 
-IMPORTANT:
-The functional requirements above define the intended behaviour.
-Do not preserve bugs in the original RTL just to maintain
-equivalence with the flawed implementation.
+## 🧑‍💻 Beginner Walkthrough
+1. Read the input files and understand the task before prompting an agent.
+2. Set up an AI coding agent and install the matching skill from [VLSI Agent Kit](https://github.com/KishoreDamam/VLSI-agkit).
+3. Ask the agent to explain requirements and plan its approach first.
+4. Point it to the lab inputs and have it produce or analyze files separately from originals.
+5. Review outputs and compare them with the specification.
+6. Independently validate using relevant EDA tools; adapt commands and paths to your setup.
+
+## 🔍 What to Focus On
+Read the original timer RTL. Ask the clean-RTL agent skill to inspect issues, explain recommendations, and produce a cleaner version. Compare both versions and independently lint, simulate, or synthesize.
+
+## ⚠️ Learning Lab Disclaimer
+These are practice examples, not production-ready IP or signoff collateral. AI output requires engineering review and tool-based validation; results vary with skill/tool versions and project setup.
+
+## 🙌 Credits
+Skill source: [Kishore Damam — VLSI Agent Kit](https://github.com/KishoreDamam/VLSI-agkit). Related learning resources: [free-fcc-claude](https://github.com/free-fcc-claude).
