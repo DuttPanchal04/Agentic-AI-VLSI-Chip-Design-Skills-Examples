@@ -6,6 +6,11 @@ This repository documents my hands-on experiments with skills from **[VLSI Agent
 
 The goal isn't to blindly trust AI-generated design work. It's to understand how domain-aware agents can assist engineers—and how to review, validate, and improve their results.
 
+
+## 🛠️ Explore Practical VLSI Chip Design Agents
+
+Looking for complete VLSI chip-design agents with practical demonstrations? Check out **[Agentic AI VLSI Design Projects](https://github.com/DuttPanchal04/Agentic-AI-VLSI-Design-Projects)** — hands-on projects demonstrating chip-design agents using **Claude Code** and the **VLSI Agent Kit**.
+
 ## 🧭 Explore the Labs
 
 | Skill | What you'll explore | Lab |
